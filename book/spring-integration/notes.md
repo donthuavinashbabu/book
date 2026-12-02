@@ -85,7 +85,7 @@
 ![picture](imgs/recipient-list-router.jpg)
 ------
 # Service activator
-* Message endpoing connect spring object or bean to message channel
+* Message endpoint connect spring object or bean to message channel
 	* Object or bean as service
 	* Service is triggered by the arrival of message into channel
 * Output of service sent to output channel\

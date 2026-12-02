@@ -19,6 +19,7 @@
 * [Glacier](glacier/README.md)
 * [IAM - Identity and Access Management](iam/README.md)
 * [images](images/README.md)
+* [KMS - Key Management Service](kms/README.md)
 * [Lambda](lambda/README.md)
 * [Neptune](neptune/README.md)
 * [RDS - Relational Database Service](rds/README.md)

@@ -18,6 +18,7 @@ public class TimerRoute extends RouteBuilder {
 
         if(route2) {
             // timer route with frequency hard coded
+            // dsl - domain specific language
             from("timer:route2?period=2000")
                     .routeId("route2")
                     .log("running route2")

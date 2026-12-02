@@ -36,6 +36,7 @@ public class PostControllerTest {
             log.info("student={}", student);
         }
     }
+
     @Test
     void studentV2() throws Exception {
         Student requestBody = Student.builder().name("a").book("b1").build();

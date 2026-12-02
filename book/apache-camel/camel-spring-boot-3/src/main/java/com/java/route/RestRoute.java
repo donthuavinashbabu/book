@@ -15,6 +15,7 @@ public class RestRoute extends RouteBuilder {
         if(route1) {
             restConfiguration().host("localhost").port("8080");
 
+            // http://localhost:8080/example/{id}
             from("timer:route1?period={{route1.timer.period}}")
                     .setHeader("id", simple("${random(6,9)}"))
                     .to("rest:get:example/{id}")

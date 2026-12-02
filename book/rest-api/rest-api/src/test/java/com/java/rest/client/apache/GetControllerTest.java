@@ -32,6 +32,7 @@ public class GetControllerTest {
             log.info("response={}", responseBody);
         }
     }
+
     @Test
     void studentsV1() throws Exception {
         HttpGet request = new HttpGet("http://localhost:9000/get/api/v1/students");
@@ -42,6 +43,7 @@ public class GetControllerTest {
             log.info("student={}", student);
         }
     }
+
     @Test
     void studentsV2() throws Exception {
         HttpGet request = new HttpGet("http://localhost:9000/get/api/v2/students");

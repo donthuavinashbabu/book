@@ -4,13 +4,16 @@ import com.spring.integration.component.Transform;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
-import org.springframework.integration.dsl.*;
+import org.springframework.integration.dsl.IntegrationFlow;
+import org.springframework.integration.dsl.Pollers;
+import org.springframework.integration.dsl.SourcePollingChannelAdapterSpec;
 import org.springframework.integration.file.FileReadingMessageSource;
 import org.springframework.integration.file.FileWritingMessageHandler;
 
 import java.io.File;
 import java.util.function.Consumer;
 
+@SuppressWarnings("all")
 @Configuration
 public class AppConfig {
 
@@ -31,7 +34,7 @@ public class AppConfig {
         Consumer<SourcePollingChannelAdapterSpec> consumer =
                 sourcePollingChannelAdapterSpec ->  sourcePollingChannelAdapterSpec.poller(Pollers.fixedDelay(500)  /*500 ms*/);
 
-        return IntegrationFlows
+        return IntegrationFlow
                 .from(fileReader(), consumer)
                 .transform(transform, "transform") // object, methodName
                 .handle(fileWriter())
