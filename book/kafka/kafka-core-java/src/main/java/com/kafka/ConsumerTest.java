@@ -75,12 +75,15 @@ public class ConsumerTest {
         try (Consumer<String, String> consumer = new KafkaConsumer<>(properties)) {
             consumer.subscribe(List.of("topic-1"));
             while (true) {
+                Thread.sleep(1000 * 10);
                 ConsumerRecords<String, String> records = consumer.poll(Duration.of(20, ChronoUnit.SECONDS));
                 for (ConsumerRecord<String, String> record : records) {
                     log.info("Topic={}, partition={}, offset={}, key={}, value={}", record.topic(), record.partition(),
                             record.offset(), record.key(), record.value());
                 }
             }
+        } catch (InterruptedException e) {
+            throw new RuntimeException(e);
         }
     }
 
