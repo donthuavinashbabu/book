@@ -1,6 +1,10 @@
 ## Install Cloud Watch in EC2 Instance
 - Create EC2CloudWatch role before performing below steps
 - Select `CloudWatchAgentAdminPolicy` to above rols. This will have ssm (system manager) read and write access. Our cloud watch configurations can be stored in ssm to reuse
+- Install collectd if you want `collectd` logs to be collected to cloudwatch
+```
+sudo yum install -y collectd
+```
 - Install amazon cloud agent
 ```
 sudo yum install -y amazon-cloudwatch-agent
@@ -9,7 +13,15 @@ sudo yum install -y amazon-cloudwatch-agent
 ```
 sudo /opt/aws/amazon-cloudwatch-agent/bin/amazon-cloudwatch-agent-config-wizard
 ```
-- After running above wizard, we will get path to config.json
+- After running above wizard, all config goes to ssm (AWS Systems Manager/Parameter Store) and also to local file `/opt/aws/amazon-cloudwatch-agent/bin/config.json`
+- check file if it exists
+```
+ls /opt/aws/amazon-cloudwatch-agent/bin/config.json
+```
+- see file content
+```
+cat /opt/aws/amazon-cloudwatch-agent/bin/config.json
+```
 - Use below command to refer ssm file
 ```
 sudo /opt/aws/amazon-cloudwatch-agent/bin/amazon-cloudwatch-agent-ctl -a fetch-config -m ec2 -c ssm:AmazonCloudWatch-linux -s
