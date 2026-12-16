@@ -23,3 +23,4 @@
 - [Windows Connect to EC2 instance via SSH](windows-connect-using-putty.md)
 - [Windows powershell connecting to EC2 using pem](windows-powershell-connect-to-ec2-using-pem.md)
 - [httpd server](httpd.md)
+- [Run Java Jar](run-java-jar.md)
