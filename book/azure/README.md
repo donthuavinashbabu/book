@@ -12,6 +12,8 @@
 - [Fabric](fabric/README.md)
 - [Azure Functions](functions/README.md)
 - [Load Balancer](load-balancer/README.md)
+- [Network](network/README.md)
+- [Security](security/README.md)
 - [VMs](vms/README.md)
 
 ## SQL Databases
