@@ -1,7 +1,7 @@
 -- Create
 ------
 -- Create User
-create user 'todoAdmin'@'localhost' identified by 'Password07122026';
+create user 'todoDevAdmin'@'localhost' identified by 'Password22122026';
 create user 'username'@'localhost' identified WITH mysql_native_password by 'password';
 
 -- Drop
@@ -10,13 +10,13 @@ drop user 'username'@'localhost';
 
 -- Grants 
 -- Grant permissions to user
-grant all on database_name.* to 'todoAdmin'@'localhost';
+grant all on todoDev.* to 'todoDevAdmin'@'localhost';
 
 -- Grant select permission on `sales` database `customers` table to user `jim`
 grant select on sales.customers to 'jim'@'localhost';
 
 -- Grant super privileges to user
-grant super on *.* to 'todoAdmin'@localhost;
+grant super on *.* to 'todoDevAdmin'@localhost;
 
 -- Grant select, insert, delete, update privileges to user
 grant select, insert, delete, update on database_name.* to 'username'@'localhost';

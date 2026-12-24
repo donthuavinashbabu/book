@@ -11,3 +11,4 @@ _No subfolders_
 * [Notes](notes.md)
 ---
 ## References
+- Youtube  - AWS KMS Key Management Service - Concepts Explained with Encryption Decryption Demo - https://www.youtube.com/watch?v=bSbyDXHVOEc

@@ -24,3 +24,4 @@
 - [Windows powershell connecting to EC2 using pem](windows-powershell-connect-to-ec2-using-pem.md)
 - [httpd server](httpd.md)
 - [Run Java Jar](run-java-jar.md)
+- [Logs from EC2 to CloudWatch](logs-to-cloudwatch.md)
