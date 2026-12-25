@@ -77,6 +77,7 @@
 * [Redis](redis/README.md)
 * [REST API](rest-api/README.md)
 * [Rest Template](rest-template/README.md)
+* [Spec Driven Development - SDD](sdd/README.md)
 * [Solr](solr/README.md)
 * [SonarQube](sonarqube/README.md)
 * [Splunk](splunk/README.md)
