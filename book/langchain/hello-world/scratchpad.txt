@@ -1,0 +1,14 @@
+initialize working repository:
+uv init
+
+create virtual environment:
+uv venv
+
+activate virtual environment:
+.venv\Scripts\activate
+
+install libraries from requirements.txt
+uv add -r requirements.txt
+
+add individual library:
+uv add library-name

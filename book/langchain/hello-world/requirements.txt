@@ -1,0 +1,13 @@
+python-dotenv
+ipykernel
+
+langchain
+langchain-community
+langchain-openai
+langchain-groq
+langchain-google-genai
+
+# to use openai free models
+transformers
+kernels
+torch

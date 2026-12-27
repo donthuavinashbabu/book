@@ -1,0 +1,28 @@
+[project]
+name = "hello-world"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Donthu Avinash Babu", email = "avinash4216@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "ipykernel>=7.4.0",
+    "kernels>=0.19.3",
+    "langchain>=1.7.1",
+    "langchain-community>=0.4.2",
+    "langchain-google-genai>=4.6.1",
+    "langchain-groq>=1.2.1",
+    "langchain-openai>=1.8.11",
+    "python-dotenv>=1.2.5",
+    "torch>=2.16.0",
+    "transformers>=5.27.1",
+]
+
+[project.scripts]
+hello-world = "hello_world:main"
+
+[build-system]
+requires = ["uv_build>=0.12.17,<0.13.0"]
+build-backend = "uv_build"

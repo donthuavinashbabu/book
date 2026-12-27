@@ -4,6 +4,7 @@
 - [Folders](#folders)
 ---
 # Folders
+* [AI Agent Skills](ai-agent-skills/README.md)
 * [Apache Beam](apache-beam/README.md)
 * [Apache Camel](apache-camel/README.md)
 * [Apache POI](apache-poi/README.md)
@@ -55,6 +56,7 @@
 * [Karate](karate/README.md)
 * [Kibana](kibana/README.md)
 * [Kubernetes K8s](kubernetes/README.md)
+* [LangChain](langchain/README.md)
 * [Learning](learning/README.md)
 * [Linux](linux/README.md)
 * [Liquibase](liquibase/README.md)
