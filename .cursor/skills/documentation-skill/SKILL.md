@@ -58,8 +58,9 @@ Use this skeleton. Keep the heading words `Folders`, `Files`, and `References`. 
 
 Rules:
 
+- Always include all three sections: `Folders`, `Files`, and `References`. Include them even when the folder has no notes or other files.
 - No subfolders: a single line `_No subfolders_` under `# Folders`, as in `book/aws/kms/README.md`.
-- No notes or extra files yet: omit those file lines. Keep the `## Files` heading only when at least one file is linked.
+- No notes or extra files yet: a single line `_No files_` under `## Files`, as in `book/devops/README.md`.
 - No references yet: keep `## References` and leave it empty.
 - Insert a new folder link in alphabetical order by the link text. Do not reorder entries that are already there.
 - Insert a new file link in alphabetical order when that list is already alphabetical. Otherwise append it.
@@ -140,7 +141,8 @@ Link the sample from the parent topic `## Files` or `# Folders` list, using the 
 ## Checklist
 
 - [ ] Parent `README.md` read, and one sibling page read
-- [ ] New folder is kebab-case and contains a topic-index `README.md`
+- [ ] New folder is kebab-case and contains a topic-index `README.md` with `Folders`, `Files`, and `References`
+- [ ] Empty `Folders` uses `_No subfolders_`; empty `Files` uses `_No files_`
 - [ ] Notes, images, and sample pages use the matching skeleton
 - [ ] Parent index links the new folder or file
 - [ ] A brand-new topic is linked from `book/README.md`

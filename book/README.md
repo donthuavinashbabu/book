@@ -37,6 +37,7 @@
 * [Gremlin](gremlin/README.md)
 * [Guava](guava/README.md)
 * [H2](h2/README.md)
+* [Harness Engineering](harness-engineering/README.md)
 * [Hibernate](hibernate/README.md)
 * [HikariCP](hikari-cp/README.md)
 * [Img](img/README.md)
