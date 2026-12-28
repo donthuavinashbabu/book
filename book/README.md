@@ -5,6 +5,7 @@
 ---
 # Folders
 * [AI Agent Skills](ai-agent-skills/README.md)
+* [AI ML - Artificial Intelligence and Machine Learning](ai-ml/README.md)
 * [Apache Beam](apache-beam/README.md)
 * [Apache Camel](apache-camel/README.md)
 * [Apache POI](apache-poi/README.md)
@@ -80,6 +81,7 @@
 * [Redis](redis/README.md)
 * [REST API](rest-api/README.md)
 * [Rest Template](rest-template/README.md)
+* [Security](security/README.md)
 * [Spec Driven Development - SDD](sdd/README.md)
 * [Solr](solr/README.md)
 * [SonarQube](sonarqube/README.md)
