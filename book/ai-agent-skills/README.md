@@ -8,7 +8,7 @@
 _No subfolders_
 ---
 ## Files
-_No files_
+- [Notes](notes.md)
 ---
 ## References
 - Youtube - 

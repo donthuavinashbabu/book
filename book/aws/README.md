@@ -5,6 +5,7 @@
 - [References](#references)
 ---
 # Folders
+* [ASM - AWS Secrets Manager](asm/README.md)
 * [CloudFormation](cloud-formation/README.md)
 * [CloudFront](cloud-front/README.md)
 * [CloudWatch](cloud-watch/README.md)
