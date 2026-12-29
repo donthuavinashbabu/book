@@ -8,7 +8,7 @@
 
 ---
 ## Files
-
+- [build-todo-app.md](build-todo-app.md)
 ---
 ## References
 - Youtube - An introduction to OpenSpec - https://www.youtube.com/watch?v=N-MftbmnmMo

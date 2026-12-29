@@ -85,7 +85,7 @@
 ### expanded six workflow commmands
 - /opsx:new - Empty change directory
 - /opsx:continue - 1 artifact per step
-- /opsx:ff - Fash Forward - fast forward all 4
+- /opsx:ff - Fast Forward - fast forward all 4
 - /opsx:verify - 3D audit checks
 - /opsx:bulk-archive - Archive multiple
 - /opsx:onboard - Interactive guide
@@ -116,16 +116,3 @@
  - Prompt constraints from `openspec/config.yaml` injected dynamically by openspec instructions without polluting generated output artifacts
 
 ---
-mkdir todo-app
-cd todo-app
-/openspec init --tools cursor
-/openspec:propose todo-app Build todo application. CRUD operations on each day task. Each task should have status and label. Status and label should have crud operation rather than hard coding
-
-Essential cli tool kit commands:
-openspec list
-openspec list --specs
-openspec show <spec-name>
-openspec status --change <name>
-openspec validate <name>
-openspec archive <name> --yes
-openspec list --json
