@@ -11,6 +11,8 @@ _No subfolders_
 - [Notes](notes.md)
 - [RAG vs Jev RAG](rag-vs-jev-rag.md)
 - [Agentic AI Project Folder Structure](agentic-ai-porject-folder-structure.md)
+- [Guardrails vs Evals vs Observability](guardrails-vs-evals-vs-observability.md)
+- [Build AI System](build-ai-system.md)
 ---
 ## References
 - Youtube - AI Engineer Roadmap తెలుగులో: సున్నా నుంచి 186 రోజుల్లో | మొదలు ఇక్కడే - https://www.youtube.com/watch?v=k6YrYvbD_W8

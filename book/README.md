@@ -22,6 +22,7 @@
 * [Core Java](core-java/README.md)
 * [Couchbase](couch-base/README.md)
 * [Cucumber](cucumber/README.md)
+* [Data](data/README.md)
 * [Data Structures Algorithms](data-structures-algorithms/README.md)
 * [DBeaver](dbeaver/README.md)
 * [Design Patterns](design-patterns/README.md)
