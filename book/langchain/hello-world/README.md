@@ -36,13 +36,7 @@ uv sync
 * [requirements.txt](requirements.txt)
 
 ## Properties
-* Create a `.env` file in `hello-world/` (ignored by git) with:
-```
-OPENAI_API_KEY=<your-openai-api-key>
-GROQ_API_KEY=<your-groq-api-key>
-```
-* `OPENAI_API_KEY` is used by `00002getEnvironmentVariable.py`.
-* `GROQ_API_KEY` is used by `00003AgentWithoutTools.py`, `00004AgentWithTools.py`, and `00005ExecuteAgentWithTools.py`.
+* Create a `.env` file in `hello-world/` (ignored by git) by copying [.env.example](.env.example) and filling in the API keys
 
 ## Files
 * [00001langchainVersion.py](src/practice/00001langchainVersion.py) - Prints the installed LangChain version (`langchain.__version__`).
