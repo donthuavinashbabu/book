@@ -24,7 +24,7 @@
 1. Object Storage - Physical data files.
 2. Table Format - Metadata and transaction management.
 3. Catalog & Governance - Discovery and access management.
-
-The biggest difference isn't where the data is stored. It's how reliably that data can be accessed, updated, and governed.
+---
+- The biggest difference isn't where the data is stored. It's how reliably that data can be accessed, updated, and governed.
 ---
 ![picture](img/datalake-vs-lakehouse.gif)
