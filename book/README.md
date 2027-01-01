@@ -4,7 +4,6 @@
 - [Folders](#folders)
 ---
 # Folders
-* [AI Agent Skills](ai-agent-skills/README.md)
 * [AI ML - Artificial Intelligence and Machine Learning](ai-ml/README.md)
 * [Apache Beam](apache-beam/README.md)
 * [Apache Camel](apache-camel/README.md)
