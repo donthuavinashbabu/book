@@ -8,6 +8,6 @@
 _No subfolders_
 ---
 ## Files
-_No files_
+- [Data lake vs Lake house](datalake-vs-lakehouse.md)
 ---
 ## References
