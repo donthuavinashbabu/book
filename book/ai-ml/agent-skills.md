@@ -1,7 +1,7 @@
 # Skills
 - Superpowers
-- Matt Pococl skills: Used to catch gaps in requirements. Command `/grill-me`
-- ECC - Everything Clause Code
+- Matt Pocock skills: Used to catch gaps in requirements. Command `/grill-me`
+- ECC - Everything Claude Code
 - Karpathy inspired skills
 - Anthropic document skills
 - Ponytail
@@ -11,7 +11,18 @@
 - Addy Osmani agent skills
 - Understand Anything
 - Impeccable
-
+---
+## Superpowers
+- https://github.com/obra/superpowers
+- Superpowers is a complete software development methodology for your coding agents, built on top of a set of composable skills and some initial instructions that make sure your agent uses them.
+-It starts from the moment you fire up your coding agent. As soon as it sees that you're building something, it doesn't just jump into trying to write code. Instead, it steps back and asks you what you're really trying to do.
+---
+## Matt Pocock skills
+- https://github.com/mattpocock/skills
+- My agent skills that I use every day to do real engineering - not vibe coding
+---
+## Everything Claude Code
+- https://github.com/affaan-m/ECC
 ---
 ## Understand Anything
 - It lives at user_home_directory\.cursor\plugins\local\understand-anything (v2.10.8 from KnowifyLab/Understand-Anything)

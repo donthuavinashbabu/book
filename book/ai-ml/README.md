@@ -9,6 +9,7 @@ _No subfolders_
 ---
 ## Files
 - [Notes](notes.md)
+- [Naming Conventions](naming-conventions.md)
 - [RAG vs Jev RAG](rag-vs-jev-rag.md)
 - [Agentic AI Project Folder Structure](agentic-ai-porject-folder-structure.md)
 - [Guardrails vs Evals vs Observability](guardrails-vs-evals-vs-observability.md)
